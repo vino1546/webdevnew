@@ -30,16 +30,19 @@ if(!isset($_SESSION["username"])){
 
  <div class="card">
     <img src="lobster.jpg" alt="lobster">
+    <p class="font">Lobster</p>
     <p class="price">Rp5.000.000</p>
  </div>
 
  <div class="card">
     <img src="kerang.jpeg" alt="kerang">
+    <p class=font>kerang</p>
     <p class="price">Rp60.000</p>
  </div>
 
  <div class="card">
     <img src="cumi.jpeg" alt="cumi-cumi">
+    <p class="font">cumi-cumi</p>
     <p class="price">Rp100.000</p>
  </div>
 </div>
@@ -47,19 +50,21 @@ if(!isset($_SESSION["username"])){
 <div class="menu-con">
    <div class="card" >
     <img src="kepiting.jpg" alt="kepiting">
+    <p class="font">kepiting</p>
     <p class="price">Rp350.000</p>
    </div>
 
    <div class="card" >
      <img src="udang.jpg" alt="udang">
+    <p class="font">udang</p>
      <p class="price">Rp85.000</p>
    </div>
 
    <div class="card" >
     <img src="asam.jpg" alt="gurame asam manis">
+    <p class="font">gurame asam manis</p>
     <p class="price">Rp75.000</p>
    </div>
-
 </div>
 </div>
 
@@ -67,18 +72,21 @@ if(!isset($_SESSION["username"])){
 
    <div class="card">
     <img src="" alt="salmon">
+    <p class="font">salmon</p>
     <p class="price">Rp150.000</p>
    </div>
 
 
    <div class="card">
-   <img src="" alt="">
-   <p class="price"></p>
+   <img src="" alt="fish and chip">
+    <p class="font">fish and chip</p>
+   <p class="price">65.000</p>
    </div>
 
    <div class="card">
-    <img src="" alt="">
-
+   <img src="" alt="nasi">
+    <p class="font">nasi</p>
+    <p class="price">Rp5.000</p>
    </div>
 </div>
 <?php
@@ -87,6 +95,11 @@ if(!isset($_SESSION["username"])){
             }
     ?>
  <style>
+
+.font{
+   font-weight:bold;
+   font-family: 'Poppins', sans-serif;
+}
 .welcome{
     position: relative;
     bottom:205%;
